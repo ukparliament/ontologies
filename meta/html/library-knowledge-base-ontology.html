@@ -71,52 +71,63 @@
       <section id="classes">
         <h2>Classes</h2>
 
+        <article class="class" id="Agent">
+          <h3>Class <a href="#Agent">Agent</a></h3>
+
+          <p>An agent, being a person or an organisation.</p>
+         </article>
         <article class="class" id="ConceptScheme">
           <h3>Class <a href="#ConceptScheme">Concept scheme</a></h3>
 
+          <p>A set of concepts, for example: the set of concepts representing organisations.</p>
          </article>
         <article class="class" id="Organisation">
           <h3>Class <a href="#Organisation">Organisation</a></h3>
 
-         </article>
+          <p>An organisation, for example: the House of Commons Library.</p>
+           <p>
+            Superclasses  &middot; Agent           </p>
+        </article>
         <article class="class" id="Person">
           <h3>Class <a href="#Person">Person</a></h3>
 
           <p>A person.</p>
-         </article>
+           <p>
+            Superclasses  &middot; Agent           </p>
+        </article>
         <article class="class" id="PublicationWork">
           <h3>Class <a href="#PublicationWork">Publication work</a></h3>
 
-         </article>
-        <article class="class" id="PublicationWorkType">
-          <h3>Class <a href="#PublicationWorkType">Publication work type</a></h3>
-
+          <p>A published work following the definition set out in the Functional Requirements for Bibliographic Records specification.</p>
          </article>
         <article class="class" id="ResearchService">
           <h3>Class <a href="#ResearchService">Research service</a></h3>
 
+          <p>An organisation providing research services for a House or Houses in Parliament. For example: the Parliamentary Office of Science and Technology providing research services to the House of Commons and the House of Lords.</p>
            <p>
             Superclasses  &middot; Organisation           </p>
         </article>
         <article class="class" id="ResearchTeam">
           <h3>Class <a href="#ResearchTeam">Research team</a></h3>
 
+          <p>A team of researchers in the House of Commons Library. For example: the Business and Transport Section.</p>
            <p>
             Superclasses  &middot; Organisation           </p>
         </article>
         <article class="class" id="Specialism">
           <h3>Class <a href="#Specialism">Specialism</a></h3>
 
-          <p>A person&#39;s currently assigned area of expertise used to determine which inquiries should be sent to them.</p>
+          <p>A person&#39;s currently assigned area of expertise used to determine which enquiries should be sent to them.</p>
          </article>
         <article class="class" id="SpecialismType">
           <h3>Class <a href="#SpecialismType">Specialism type</a></h3>
 
-          <p>A person&#39;s currently assigned area of expertise used to determine which inquiries should be sent to them.</p>
+          <p>The type of a specialism, being either policy or statistics.</p>
          </article>
         <article class="class" id="Subject">
           <h3>Class <a href="#Subject">Subject</a></h3>
 
+          <p>A subject referencing a concept in the House of Commons Library Thesaurus.</p>
          </article>
       </section>
  
@@ -132,7 +143,8 @@
             >
           </h3>
 
- 
+           <p>Relates a publication work to its author. A publication work may have one or more authors, or none.</p>
+
           <p>
             <a href="#PublicationWork"
               >PublicationWork</a
@@ -150,7 +162,8 @@
             >
           </h3>
 
- 
+           <p>Relates a subject to its parent subject in the House of Commons Library Thesaurus. A subject may have one or more parents, or none.</p>
+
           <p>
             <a href="#Subject"
               >Subject</a
@@ -168,7 +181,8 @@
             >
           </h3>
 
- 
+           <p>Relates a publication work to its contributor. A publication work may have one or more contributors, or none.</p>
+
           <p>
             <a href="#Work"
               >Work</a
@@ -186,31 +200,14 @@
             >
           </h3>
 
- 
+           <p>Relates a research team to the research service of which that team forms part. All research teams form part of the House of Commons Library.</p>
+
           <p>
             <a href="#ResearchTeam"
               >ResearchTeam</a
             >
             &mdash; Forms part of &mdash;
             <a href="#ResearchService">ResearchService</a>
-          </p>
-        </article>
-
-        <article class="objectproperty" id="hasPublicationWorkType">
-          <h3>
-            Object property
-            <a href="#hasPublicationWorkType"
-              >Has publication work type</a
-            >
-          </h3>
-
- 
-          <p>
-            <a href="#PublicationWork"
-              >PublicationWork</a
-            >
-            &mdash; Has publication work type &mdash;
-            <a href="#PublicationWorkType">PublicationWorkType</a>
           </p>
         </article>
 
@@ -222,7 +219,8 @@
             >
           </h3>
 
- 
+           <p>Relates a specialism to its type. A specialism has a type of either policy or statistics, or both.</p>
+
           <p>
             <a href="#Specialism"
               >Specialism</a
@@ -240,7 +238,7 @@
             >
           </h3>
 
-           <p>Relates a person to the section they are head of.</p>
+           <p>Relates a person to the research team they lead. A person may be head of one research team, or none.</p>
 
           <p>
             <a href="#Person"
@@ -259,7 +257,8 @@
             >
           </h3>
 
- 
+           <p>Relates a subject to the concept scheme of which it forms part. A subject forms part of one concept scheme.</p>
+
           <p>
             <a href="#Subject"
               >Subject</a
@@ -277,7 +276,8 @@
             >
           </h3>
 
- 
+           <p>Relates a person to the research team to which they belong. A person may belong to one or more research teams.</p>
+
           <p>
             <a href="#Person"
               >Person</a
@@ -295,7 +295,8 @@
             >
           </h3>
 
- 
+           <p>Relates a publication work to the research team owning that work. A publication work may be owned by one or more research teams, or none.</p>
+
           <p>
             <a href="#PublicationWork"
               >PublicationWork</a
@@ -313,7 +314,8 @@
             >
           </h3>
 
- 
+           <p>Relates a publication work to the research service publishing that work. At present, a publication work is published by one research service.</p>
+
           <p>
             <a href="#PublicationWork"
               >PublicationWork</a
@@ -331,7 +333,7 @@
             >
           </h3>
 
-           <p>The subject with which the assigned specialism is in.</p>
+           <p>Relates a specialism to the subject that specialism is in. A specialism is in one subject.</p>
 
           <p>
             <a href="#Specialism"
@@ -350,7 +352,7 @@
             >
           </h3>
 
-           <p>The person who is currently assigned the specialism for the purposes of routing inquiries.</p>
+           <p>Relates a specialism to the person holding that specialism. A specialism is of one person.</p>
 
           <p>
             <a href="#Specialism"
@@ -369,7 +371,8 @@
             >
           </h3>
 
- 
+           <p>Relates a publication work to its subject. A publication work may have one or more subjects, or none.</p>
+
           <p>
             <a href="#PublicationWork"
               >PublicationWork</a
@@ -389,7 +392,7 @@
             <a href="#abbreviation">Abbreviation</a>
           </h3>
 
-          <p></p>
+          <p>Relates a research team to its abbreviation, for example: the Parliament and Constitution Centre having the abbreviation PCC.</p>
 
           <p>
             ResearchTeam &mdash; Abbreviation &mdash;
@@ -403,7 +406,7 @@
             <a href="#alphabetisationLetter">Alphabetisation letter</a>
           </h3>
 
-          <p></p>
+          <p>Relates a subject to the first character of its label. Used to list subjects under A to Z in the absence of Cypher supporting initial character queries.</p>
 
           <p>
             Subject &mdash; Alphabetisation letter &mdash;
@@ -417,7 +420,7 @@
             <a href="#availabilityNoteInternal">Availability note internal</a>
           </h3>
 
-          <p>A note used to record if a specialist is temporarily unavailable or as part of the soft delete process when a specialist has left the Library. This note does not appear in the Library Knowledge Base.</p>
+          <p>Used to record if a specialist is temporarily unavailable or as part of the soft delete process when a specialist has left the Library.</p>
 
           <p>
             Person &mdash; Availability note internal &mdash;
@@ -431,24 +434,10 @@
             <a href="#brandColour">Brand colour</a>
           </h3>
 
-          <p></p>
+          <p>Relates a research service to the colour used in their branding. For example: the House of Commons Library using red as their brand colour.</p>
 
           <p>
             ResearchService &mdash; Brand colour &mdash;
-            string
-          </p>
-        </article>
-
-        <article class="dataproperty" id="conceptType">
-          <h3>
-            Data property
-            <a href="#conceptType">Concept type</a>
-          </h3>
-
-          <p></p>
-
-          <p>
-            Subject &mdash; Concept type &mdash;
             string
           </p>
         </article>
@@ -459,7 +448,7 @@
             <a href="#description">Description</a>
           </h3>
 
-          <p></p>
+          <p>Relates an organisation to a description of that organisation.</p>
 
           <p>
             Organisation &mdash; Description &mdash;
@@ -473,24 +462,24 @@
             <a href="#email">Email</a>
           </h3>
 
-          <p></p>
+          <p>Relates an agent - being a person or an organisation - to the email address of that agent.</p>
 
           <p>
-            Person &mdash; Email &mdash;
+            Agent &mdash; Email &mdash;
             string
           </p>
         </article>
 
-        <article class="dataproperty" id="indexerNote">
+        <article class="dataproperty" id="indexerNoteInternal">
           <h3>
             Data property
-            <a href="#indexerNote">Indexer note</a>
+            <a href="#indexerNoteInternal">Indexer note internal</a>
           </h3>
 
-          <p></p>
+          <p>Relates a subject to a note applied by librarians to inform indexers on how that subject should be applied when indexing.</p>
 
           <p>
-            Subject &mdash; Indexer note &mdash;
+            Subject &mdash; Indexer note internal &mdash;
             string
           </p>
         </article>
@@ -501,24 +490,10 @@
             <a href="#isCurrentlyAvailable">Is currently available</a>
           </h3>
 
-          <p></p>
+          <p>Used to record whether a person is currently available to handle enquiries.</p>
 
           <p>
             Person &mdash; Is currently available &mdash;
-            boolean
-          </p>
-        </article>
-
-        <article class="dataproperty" id="isTopicTerm">
-          <h3>
-            Data property
-            <a href="#isTopicTerm">Is topic term</a>
-          </h3>
-
-          <p></p>
-
-          <p>
-            Subject &mdash; Is topic term &mdash;
             boolean
           </p>
         </article>
@@ -529,7 +504,7 @@
             <a href="#label">Label</a>
           </h3>
 
-          <p></p>
+          <p>Relates a subject to its label.</p>
 
           <p>
             Subject &mdash; Label &mdash;
@@ -543,10 +518,10 @@
             <a href="#name">Name</a>
           </h3>
 
-          <p></p>
+          <p>Relates an agent to their name, for example: &#39;House of Commons Library&#39; or &#39;John Smith&#39;.</p>
 
           <p>
-            Person &mdash; Name &mdash;
+            Agent &mdash; Name &mdash;
             string
           </p>
         </article>
@@ -557,10 +532,10 @@
             <a href="#phoneNumber">Phone number</a>
           </h3>
 
-          <p></p>
+          <p>Relates an agent to their telephone number.</p>
 
           <p>
-            Person &mdash; Phone number &mdash;
+            Agent &mdash; Phone number &mdash;
             string
           </p>
         </article>
@@ -571,7 +546,7 @@
             <a href="#publicationWorkURL">Publication work URL</a>
           </h3>
 
-          <p></p>
+          <p>Relates a publication work to the URL of the landing page of that publication on one of the three research service websites.</p>
 
           <p>
             PublicationWork &mdash; Publication work URL &mdash;
@@ -585,7 +560,7 @@
             <a href="#publishedOn">Published on</a>
           </h3>
 
-          <p></p>
+          <p>Relates a published work to the date on which that publication was first published or the date of its last major update.</p>
 
           <p>
             PublicationWork &mdash; Published on &mdash;
@@ -599,7 +574,7 @@
             <a href="#reference">Reference</a>
           </h3>
 
-          <p>The bibliographic reference of a work, for example: &#39;SN00195&#39; as the bibliographic reference for &#39;1999 benefit uprating&#39;.</p>
+          <p>Relates a publication work to its bibliographic reference, for example: &#39;SN00195&#39; being the bibliographic reference for the publication &#39;1999 benefit uprating&#39;.</p>
 
           <p>
             PublicationWork &mdash; Reference &mdash;
@@ -613,7 +588,7 @@
             <a href="#scopeNote">Scope note</a>
           </h3>
 
-          <p></p>
+          <p>Relates a subject to the note setting out the definition of the subject in the context of the House of Commons Library Thesaurus and providing guidance on its usage to indexers.</p>
 
           <p>
             Subject &mdash; Scope note &mdash;
@@ -627,7 +602,7 @@
             <a href="#shortLabel">Short label</a>
           </h3>
 
-          <p></p>
+          <p>Relates an organisation to its shortened label, for example: &#39;Commons Library&#39; being the shortened label of the House of Commons Library.</p>
 
           <p>
             Organisation &mdash; Short label &mdash;
@@ -641,7 +616,7 @@
             <a href="#sortName">Sort name</a>
           </h3>
 
-          <p></p>
+          <p>Relates a person to their sort name, for example: &#39;Smith, John&#39;.</p>
 
           <p>
             Person &mdash; Sort name &mdash;
@@ -655,7 +630,7 @@
             <a href="#specialismNote">Specialism note</a>
           </h3>
 
-          <p></p>
+          <p>Relates a specialism to a note on that specialism setting out the context in which that specialism applies.</p>
 
           <p>
             Specialism &mdash; Specialism note &mdash;
@@ -669,7 +644,7 @@
             <a href="#summary">Summary</a>
           </h3>
 
-          <p></p>
+          <p>Relates a publication work to its summary text.</p>
 
           <p>
             PublicationWork &mdash; Summary &mdash;
@@ -683,7 +658,7 @@
             <a href="#synonym">Synonym</a>
           </h3>
 
-          <p></p>
+          <p>Relates a subject to any synonyms of that subject, for example: the subject &#39;avian influenza&#39; having synonyms &#39;bird flu&#39; and &#39;avian flu&#39;.</p>
 
           <p>
             Subject &mdash; Synonym &mdash;
@@ -697,7 +672,7 @@
             <a href="#teaserText">Teaser text</a>
           </h3>
 
-          <p></p>
+          <p>Relates a publication work to the text used to advertise that published work.</p>
 
           <p>
             PublicationWork &mdash; Teaser text &mdash;
@@ -711,7 +686,7 @@
             <a href="#title">Title</a>
           </h3>
 
-          <p></p>
+          <p>Relates a publication work to its title.</p>
 
           <p>
             PublicationWork &mdash; Title &mdash;
@@ -725,7 +700,7 @@
             <a href="#triageOrder">Triage order</a>
           </h3>
 
-          <p>The order determined by heads of section to manage request allocation.</p>
+          <p>Relates a specialism to its order in a set of specialisms having the same subject. This order is determined by heads of section to manage request allocation.</p>
 
           <p>
             Specialism &mdash; Triage order &mdash;
@@ -739,7 +714,7 @@
             <a href="#workingPatternNote">Working pattern note</a>
           </h3>
 
-          <p>A note used to describe the working pattern of a subject specialist in terms of daily and hourly working patterns.</p>
+          <p>Relates a person to a note on their working patterns. For example: that John Smith does not work on Fridays and so would not be available to respond to enquiries.</p>
 
           <p>
             Specialism &mdash; Working pattern note &mdash;
@@ -751,6 +726,14 @@
          <section id="subclasses">
         <h2>Subclasses</h2>
         <table>
+          <tr>
+            <td>/<wbr>ontologies/<wbr>library-knowledge-base/<wbr>Person</td>
+            <td>/<wbr>ontologies/<wbr>library-knowledge-base/<wbr>Agent</td>
+          </tr>
+          <tr>
+            <td>/<wbr>ontologies/<wbr>library-knowledge-base/<wbr>Organisation</td>
+            <td>/<wbr>ontologies/<wbr>library-knowledge-base/<wbr>Agent</td>
+          </tr>
           <tr>
             <td>/<wbr>ontologies/<wbr>library-knowledge-base/<wbr>ResearchService</td>
             <td>/<wbr>ontologies/<wbr>library-knowledge-base/<wbr>Organisation</td>
@@ -841,7 +824,7 @@
 
     <footer>
       <p>
-        Generated 2026-11-27 13:58:49.267201+00:00 from a
+        Generated 2026-12-01 14:09:34.599844+00:00 from a
         <a href="https://raw.githubusercontent.com/ukparliament/ontologies/master/../library-knowledge-base/library-knowledge-base-ontology.ttl">Turtle file</a>. Visualization:
         <a
           href="https://api.parliament.uk/webvowl/#iri=https://raw.githubusercontent.com/ukparliament/ontologies/master/../library-knowledge-base/library-knowledge-base-ontology.ttl"
