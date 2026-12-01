@@ -25,56 +25,58 @@
 
 # Classes
 
+lkb:Agent rdf:type owl:Class ;
+	rdfs:label "Agent"@en ;
+	rdfs:comment "An agent, being a person or an organisation."@en ;
+	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
+	
 lkb:Person rdf:type owl:Class ;
+	rdfs:subClassOf lkb:Agent ;
 	rdfs:label "Person"@en ;
 	rdfs:comment "A person."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:Subject rdf:type owl:Class ;
 	rdfs:label "Subject"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "A subject referencing a concept in the House of Commons Library Thesaurus."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:ConceptScheme rdf:type owl:Class ;
 	rdfs:label "Concept scheme"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "A set of concepts, for example: the set of concepts representing organisations."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:Organisation rdf:type owl:Class ;
+	rdfs:subClassOf lkb:Agent ;
 	rdfs:label "Organisation"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "An organisation, for example: the House of Commons Library."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:Specialism rdf:type owl:Class ;
 	rdfs:label "Specialism"@en ;
-	rdfs:comment "A person's currently assigned area of expertise used to determine which inquiries should be sent to them."@en ;
+	rdfs:comment "A person's currently assigned area of expertise used to determine which enquiries should be sent to them."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:SpecialismType rdf:type owl:Class ;
 	rdfs:label "Specialism type"@en ;
-	rdfs:comment "A person's currently assigned area of expertise used to determine which inquiries should be sent to them."@en ;
+	rdfs:comment "The type of a specialism, being either policy or statistics."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:PublicationWork rdf:type owl:Class ;
 	rdfs:label "Publication work"@en ;
-	rdfs:comment ""@en ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-	
-lkb:PublicationWorkType rdf:type owl:Class ;
-	rdfs:label "Publication work type"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "A published work following the definition set out in the Functional Requirements for Bibliographic Records specification."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:ResearchService rdf:type owl:Class ;
 	rdfs:subClassOf lkb:Organisation ;
 	rdfs:label "Research service"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "An organisation providing research services for a House or Houses in Parliament. For example: the Parliamentary Office of Science and Technology providing research services to the House of Commons and the House of Lords."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:ResearchTeam rdf:type owl:Class ;
 	rdfs:subClassOf lkb:Organisation ;
 	rdfs:label "Research team"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "A team of researchers in the House of Commons Library. For example: the Business and Transport Section."@en ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 	
@@ -82,100 +84,93 @@ lkb:ResearchTeam rdf:type owl:Class ;
 
 lkb:author rdf:type owl:ObjectProperty ;
 	rdfs:label "Author"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to its author. A publication work may have one or more authors, or none."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range lkb:Person ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:broader rdf:type owl:ObjectProperty ;
 	rdfs:label "Broader"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a subject to its parent subject in the House of Commons Library Thesaurus. A subject may have one or more parents, or none."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range lkb:Subject ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:inScheme rdf:type owl:ObjectProperty ;
 	rdfs:label "In scheme"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a subject to the concept scheme of which it forms part. A subject forms part of one concept scheme."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range lkb:ConceptScheme ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:contributor rdf:type owl:ObjectProperty ;
 	rdfs:label "Contributor"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to its contributor. A publication work may have one or more contributors, or none."@en ;
 	rdfs:domain lkb:Work ;
 	rdfs:range lkb:PublicationWork ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:memberOf rdf:type owl:ObjectProperty ;
 	rdfs:label "Member of"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a person to the research team to which they belong. A person may belong to one or more research teams."@en ;
 	rdfs:domain lkb:Person ;
 	rdfs:range lkb:ResearchTeam ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:headOf rdf:type owl:ObjectProperty ;
 	rdfs:label "Head of"@en ;
-	rdfs:comment "Relates a person to the section they are head of."@en ;
+	rdfs:comment "Relates a person to the research team they lead. A person may be head of one research team, or none."@en ;
 	rdfs:domain lkb:Person ;
 	rdfs:range lkb:ResearchTeam ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:specialismOf rdf:type owl:ObjectProperty ;
 	rdfs:label "Specialism of"@en ;
-	rdfs:comment "The person who is currently assigned the specialism for the purposes of routing inquiries."@en ;
+	rdfs:comment "Relates a specialism to the person holding that specialism. A specialism is of one person."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range lkb:Person ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 	
 lkb:ownedByResearchTeam rdf:type owl:ObjectProperty ;
 	rdfs:label "Owned by research team"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to the research team owning that work. A publication work may be owned by one or more research teams, or none."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range lkb:ResearchTeam ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:publishedBy rdf:type owl:ObjectProperty ;
 	rdfs:label "Published by"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to the research service publishing that work. At present, a publication work is published by one research service."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range lkb:ResearchService ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:formsPartOf rdf:type owl:ObjectProperty ;
 	rdfs:label "Forms part of"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a research team to the research service of which that team forms part. All research teams form part of the House of Commons Library."@en ;
 	rdfs:domain lkb:ResearchTeam ;
 	rdfs:range lkb:ResearchService ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:specialismIn rdf:type owl:ObjectProperty ;
 	rdfs:label "Specialism in"@en ;
-	rdfs:comment "The subject with which the assigned specialism is in."@en ;
+	rdfs:comment "Relates a specialism to the subject that specialism is in. A specialism is in one subject."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range lkb:Subject ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:subject rdf:type owl:ObjectProperty ;
 	rdfs:label "Subject"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to its subject. A publication work may have one or more subjects, or none."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range lkb:Subject ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:hasSpecialismType rdf:type owl:ObjectProperty ;
 	rdfs:label "Has specialism type"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a specialism to its type. A specialism has a type of either policy or statistics, or both."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range lkb:SpecialismType ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:hasPublicationWorkType rdf:type owl:ObjectProperty ;
-	rdfs:label "Has publication work type"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:PublicationWork ;
-	rdfs:range lkb:PublicationWorkType ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 
@@ -183,238 +178,196 @@ lkb:hasPublicationWorkType rdf:type owl:ObjectProperty ;
 
 lkb:abbreviation rdf:type owl:DatatypeProperty ;
 	rdfs:label "Abbreviation"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a research team to its abbreviation, for example: the Parliament and Constitution Centre having the abbreviation PCC."@en ;
 	rdfs:domain lkb:ResearchTeam ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:alphabetisationLetter rdf:type owl:DatatypeProperty ;
 	rdfs:label "Alphabetisation letter"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a subject to the first character of its label. Used to list subjects under A to Z in the absence of Cypher supporting initial character queries."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:alphabetisationLetter rdf:type owl:DatatypeProperty ;
 	rdfs:label "Alphabetisation letter"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a person to the first character of their family name. Used to list people under A to Z in the absence of Cypher supporting initial character queries."@en ;
 	rdfs:domain lkb:Person ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:name rdf:type owl:DatatypeProperty ;
 	rdfs:label "Name"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:Person ;
+	rdfs:comment "Relates an agent to their name, for example: 'House of Commons Library' or 'John Smith'."@en ;
+	rdfs:domain lkb:Agent ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:availabilityNoteInternal rdf:type owl:DatatypeProperty ;
 	rdfs:label "Availability note internal"@en ;
-	rdfs:comment "A note used to record if a specialist is temporarily unavailable or as part of the soft delete process when a specialist has left the Library. This note does not appear in the Library Knowledge Base."@en ;
+	rdfs:comment "Used to record if a specialist is temporarily unavailable or as part of the soft delete process when a specialist has left the Library."@en ;
 	rdfs:domain lkb:Person ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:brandColour rdf:type owl:DatatypeProperty ;
 	rdfs:label "Brand colour"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a research service to the colour used in their branding. For example: the House of Commons Library using red as their brand colour."@en ;
 	rdfs:domain lkb:ResearchService ;
-	rdfs:range xsd:string ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:conceptType rdf:type owl:DatatypeProperty ;
-	rdfs:label "Concept type"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:Subject ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:description rdf:type owl:DatatypeProperty ;
 	rdfs:label "Description"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates an organisation to a description of that organisation."@en ;
 	rdfs:domain lkb:Organisation ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:email rdf:type owl:DatatypeProperty ;
 	rdfs:label "Email"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:Person ;
+	rdfs:comment "Relates an agent - being a person or an organisation - to the email address of that agent."@en ;
+	rdfs:domain lkb:Agent ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
-lkb:email rdf:type owl:DatatypeProperty ;
-	rdfs:label "Email"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:ResearchTeam ;
-	rdfs:range xsd:string ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:indexerNote rdf:type owl:DatatypeProperty ;
-	rdfs:label "Indexer note"@en ;
-	rdfs:comment ""@en ;
+lkb:indexerNoteInternal rdf:type owl:DatatypeProperty ;
+	rdfs:label "Indexer note internal"@en ;
+	rdfs:comment "Relates a subject to a note applied by librarians to inform indexers on how that subject should be applied when indexing."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:isCurrentlyAvailable rdf:type owl:DatatypeProperty ;
 	rdfs:label "Is currently available"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Used to record whether a person is currently available to handle enquiries."@en ;
 	rdfs:domain lkb:Person ;
 	rdfs:range xsd:boolean ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:isTopicTerm rdf:type owl:DatatypeProperty ;
-	rdfs:label "Is topic term"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:Subject ;
-	rdfs:range xsd:boolean ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:label rdf:type owl:DatatypeProperty ;
 	rdfs:label "Label"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a subject to its label."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:label rdf:type owl:DatatypeProperty ;
 	rdfs:label "Label"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a concept scheme to its label."@en ;
 	rdfs:domain lkb:ConceptScheme ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:label rdf:type owl:DatatypeProperty ;
 	rdfs:label "Label"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:Organisation ;
-	rdfs:range xsd:string ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:label rdf:type owl:DatatypeProperty ;
-	rdfs:label "Label"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a specialism to its label."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:label rdf:type owl:DatatypeProperty ;
 	rdfs:label "Label"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a specialism type to its label."@en ;
 	rdfs:domain lkb:SpecialismType ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:label rdf:type owl:DatatypeProperty ;
-	rdfs:label "Label"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:PublicationWorkType ;
-	rdfs:range xsd:string ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:sortName rdf:type owl:DatatypeProperty ;
 	rdfs:label "Sort name"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a person to their sort name, for example: 'Smith, John'."@en ;
 	rdfs:domain lkb:Person ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:phoneNumber rdf:type owl:DatatypeProperty ;
 	rdfs:label "Phone number"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:Person ;
-	rdfs:range xsd:string ;
-	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
-lkb:phoneNumber rdf:type owl:DatatypeProperty ;
-	rdfs:label "Phone number"@en ;
-	rdfs:comment ""@en ;
-	rdfs:domain lkb:ResearchTeam ;
+	rdfs:comment "Relates an agent to their telephone number."@en ;
+	rdfs:domain lkb:Agent ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:publishedOn rdf:type owl:DatatypeProperty ;
 	rdfs:label "Published on"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a published work to the date on which that publication was first published or the date of its last major update."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range xsd:dateTime ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:publicationWorkURL rdf:type owl:DatatypeProperty ;
 	rdfs:label "Publication work URL"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to the URL of the landing page of that publication on one of the three research service websites."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:reference rdf:type owl:DatatypeProperty ;
 	rdfs:label "Reference"@en ;
-	rdfs:comment "The bibliographic reference of a work, for example: 'SN00195' as the bibliographic reference for '1999 benefit uprating'."@en ;
+	rdfs:comment "Relates a publication work to its bibliographic reference, for example: 'SN00195' being the bibliographic reference for the publication '1999 benefit uprating'."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:scopeNote rdf:type owl:DatatypeProperty ;
 	rdfs:label "Scope note"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a subject to the note setting out the definition of the subject in the context of the House of Commons Library Thesaurus and providing guidance on its usage to indexers."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:shortLabel rdf:type owl:DatatypeProperty ;
 	rdfs:label "Short label"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates an organisation to its shortened label, for example: 'Commons Library' being the shortened label of the House of Commons Library."@en ;
 	rdfs:domain lkb:Organisation ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:specialismNote rdf:type owl:DatatypeProperty ;
 	rdfs:label "Specialism note"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a specialism to a note on that specialism setting out the context in which that specialism applies."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:summary rdf:type owl:DatatypeProperty ;
 	rdfs:label "Summary"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to its summary text."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:synonym rdf:type owl:DatatypeProperty ;
 	rdfs:label "Synonym"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a subject to any synonyms of that subject, for example: the subject 'avian influenza' having synonyms 'bird flu' and 'avian flu'."@en ;
 	rdfs:domain lkb:Subject ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:teaserText rdf:type owl:DatatypeProperty ;
 	rdfs:label "Teaser text"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to the text used to advertise that published work."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
-
+	
 lkb:title rdf:type owl:DatatypeProperty ;
 	rdfs:label "Title"@en ;
-	rdfs:comment ""@en ;
+	rdfs:comment "Relates a publication work to its title."@en ;
 	rdfs:domain lkb:PublicationWork ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:triageOrder rdf:type owl:DatatypeProperty ;
 	rdfs:label "Triage order"@en ;
-	rdfs:comment "The order determined by heads of section to manage request allocation."@en ;
+	rdfs:comment "Relates a specialism to its order in a set of specialisms having the same subject. This order is determined by heads of section to manage request allocation."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range xsd:integer ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
 
 lkb:workingPatternNote rdf:type owl:DatatypeProperty ;
 	rdfs:label "Working pattern note"@en ;
-	rdfs:comment "A note used to describe the working pattern of a subject specialist in terms of daily and hourly working patterns."@en ;
+	rdfs:comment "Relates a person to a note on their working patterns. For example: that John Smith does not work on Fridays and so would not be available to respond to enquiries."@en ;
 	rdfs:domain lkb:Specialism ;
 	rdfs:range xsd:string ;
 	rdfs:isDefinedBy <http://parliament.uk/ontologies/library-knowledge-base/> .
