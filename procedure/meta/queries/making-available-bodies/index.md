@@ -4,11 +4,11 @@ As per our [making available model](https://ukparliament.github.io/ontologies/ma
 
 A list of the bodies that exists in our current data can be found below. Due to machinery of government changes, some bodies may have been closed, for example the Department for Business, Energy and Industrial Strategy which closed in February 2023 and was replace by Department for Business and Trade and Department for Energy Security and Net Zero. 
 
-* [All making available bodies](https://api.parliament.uk/s/1b390819)
+* [All making available bodies](https://shorter.matdata.eu/70)
 
-* [Current making available bodies](https://api.parliament.uk/s/890f9316)
+* [Current making available bodies](https://shorter.matdata.eu/71)
 
-* [Closed making available bodies](https://api.parliament.uk/s/a62e4cea)
+* [Closed making available bodies](https://shorter.matdata.eu/72)
 
 If you are interested in seeing where bodies have laid things before Parliament more can be found here:
 
