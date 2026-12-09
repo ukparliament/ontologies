@@ -11,67 +11,67 @@ FILTER ( str(?itemDate) <= '2020-02-06')
 
 ### Motions across all procedures 
 
-* [Commons motion to consider the instrument](https://api.parliament.uk/s/a6bfaea3)
+* [Commons motion to consider the instrument](https://shorter.matdata.eu/73)
 
-* [Lords motion to consider the instrument](https://api.parliament.uk/s/36756cdb)
+* [Lords motion to consider the instrument](https://shorter.matdata.eu/74)
 
-* [Lords motion to take note of the instrument](https://api.parliament.uk/s/d119237a)
+* [Lords motion to take note of the instrument](https://shorter.matdata.eu/75)
   
 
 ### Motions tabled against affirmative instruments (including super-affirmative instruments)
 
-* [Commons and Lords motions to approve the instrument tabled by the government](https://api.parliament.uk/s/456ade73)
+* [Commons and Lords motions to approve the instrument tabled by the government](https://shorter.matdata.eu/76)
 
-* [Lords non-fatal motion to object to the instrument](https://api.parliament.uk/s/d119237a)
+* [Lords non-fatal motion to object to the instrument](https://shorter.matdata.eu/77)
 
-* [Lords fatal motion to stop the instrument being/becoming law](https://api.parliament.uk/s/b7de7bb3)
+* [Lords fatal motion to stop the instrument being/becoming law](https://shorter.matdata.eu/78)
 
-* [Lords motion tabled that Standing Order 73 be dispensed with to enable motion to approve to be moved](https://api.parliament.uk/s/88678c93)
+* [Lords motion tabled that Standing Order 73 be dispensed with to enable motion to approve to be moved](https://shorter.matdata.eu/79)
 
 
 ### Motions tabled against negative instruments 
 
-* [Commons fatal prayer to stop the instrument being/becoming law](https://api.parliament.uk/s/30a5d21d)
+* [Commons fatal prayer to stop the instrument being/becoming law](https://shorter.matdata.eu/7a)
 
-* [Commons non-fatal prayer to object to the instrument](https://api.parliament.uk/s/6da9a310)
+* [Commons non-fatal prayer to object to the instrument](https://shorter.matdata.eu/7b)
 
-* [Commons motion to refer the instrument to a Delegated Legislation Committee (DLC)](https://api.parliament.uk/s/b0ff7dfd)
+* [Commons motion to refer the instrument to a Delegated Legislation Committee (DLC)](https://shorter.matdata.eu/7c)
 
-* [Lords fatal prayer to stop the instrument being/becoming law](https://api.parliament.uk/s/ce4396b3)
+* [Lords fatal prayer to stop the instrument being/becoming law](https://shorter.matdata.eu/7d)
 
-* [Lords non-fatal prayer to object to the instrument](https://api.parliament.uk/s/fd3578ac)
+* [Lords non-fatal prayer to object to the instrument](https://shorter.matdata.eu/7e)
   
 
 ### Motions tabled against proposals for draft remedial orders 
 
-* [Lords non-fatal motion to object to the proposal for a draft remedial order](https://api.parliament.uk/s/b79c419b)
+* [Lords non-fatal motion to object to the proposal for a draft remedial order](https://shorter.matdata.eu/7f)
   
  
 ### Motions tabled against super-affirmative instruments 
 
-* [Commons motion that subsections (6) to (9) of section 268 of the Investigatory Powers Act 2016 should apply](https://api.parliament.uk/s/55694fea)
+* [Commons motion that subsections (6) to (9) of section 268 of the Investigatory Powers Act 2016 should apply](https://shorter.matdata.eu/7g)
 
-* [Lords motion that subsections (6) to (9) of section 268 of the Investigatory Powers Act 2016 should apply](https://api.parliament.uk/s/5732f8af)
+* [Lords motion that subsections (6) to (9) of section 268 of the Investigatory Powers Act 2016 should apply](https://shorter.matdata.eu/7i)
 
-* [Legislative Reform Orders - Commons motion to disagree with the procedure recommendation made by the Commons committee](https://api.parliament.uk/s/6030a8e6)
+* [Legislative Reform Orders - Commons motion to disagree with the procedure recommendation made by the Commons committee](https://shorter.matdata.eu/7j)
 
-* [Legislative Reform Orders - Commons motion to disagree with the decision made by the Commons committee](https://api.parliament.uk/s/9757f4c1)
+* [Legislative Reform Orders - Commons motion to disagree with the decision made by the Commons committee](https://shorter.matdata.eu/7k)
 
-* [Legislative Reform Orders - Lords motion to disagree with the procedure recommendation made by the Delegated Powers and Regulatory Reform Committee (DPRRC)](https://api.parliament.uk/s/c48a1aae)
+* [Legislative Reform Orders - Lords motion to disagree with the procedure recommendation made by the Delegated Powers and Regulatory Reform Committee (DPRRC)](https://shorter.matdata.eu/7l)
 
-* [Legislative Reform Orders - Lords motion to disagree with the decision made by the Delegated Powers and Regulatory Reform Committee (DPRRC)](https://api.parliament.uk/s/a0683044)
+* [Legislative Reform Orders - Lords motion to disagree with the decision made by the Delegated Powers and Regulatory Reform Committee (DPRRC)](https://shorter.matdata.eu/7m)
   
 
 ### Motions tabled against treaties  
 
-* [Commons motion that the treaty should not be ratified](https://api.parliament.uk/s/5dd5b3cd)
+* [Commons motion that the treaty should not be ratified](https://shorter.matdata.eu/7n)
 
-* [Commons motion calling on objection period A to be extended](https://api.parliament.uk/s/6e915744)
+* [Commons motion calling on objection period A to be extended](https://shorter.matdata.eu/7o)
 
-* [Lords motion that the treaty should not be ratified](https://api.parliament.uk/s/3659cf0f)
+* [Lords motion that the treaty should not be ratified](https://shorter.matdata.eu/7p)
 
-* [Lords motion calling on objection period A to be extended](https://api.parliament.uk/s/80284bd5)
+* [Lords motion calling on objection period A to be extended](https://shorter.matdata.eu/7q)
 
-* [Lords non-fatal motion to object to the treaty](https://api.parliament.uk/s/f239c0a6)
+* [Lords non-fatal motion to object to the treaty](https://shorter.matdata.eu/7r)
 
-* [Lords motion to take note of the treaty](https://api.parliament.uk/s/4d20b9be)
+* [Lords motion to take note of the treaty](https://shorter.matdata.eu/7s)
