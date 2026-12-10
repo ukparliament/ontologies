@@ -4,4 +4,3 @@
 
 * [Time-bound routes](time-bound-routes)
   
-* [Step collections](step-collections)
