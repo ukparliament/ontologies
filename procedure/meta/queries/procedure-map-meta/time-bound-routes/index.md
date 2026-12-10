@@ -14,4 +14,4 @@ Without time bound routes it becomes impossible to reflect changes to procedure 
 
 The following query shows all of the routes that are time-bound with either a start date, an end date or both:
 
-* [Time-bound routes](https://api.parliament.uk/s/883f91d6)
+* [Time-bound routes](https://shorter.matdata.eu/7t)
