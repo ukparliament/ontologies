@@ -125,73 +125,73 @@ When an instrument has been brought into operation before it has been laid befor
 
 Once draft instruments reach the end of parliamentary procedure there is the potential for them to be made (signed into law). For the draft affirmative procedure and the draft affirmative remedial order procedure this can happen at any stage after the final House has approved the instrument. For draft negatives this can happen at any stage after the prayer period has ended (as long as the House has not rejected the instrument). 
 
-* [Draft instruments waiting to be signed into law](https://api.parliament.uk/s/c20c3144)
+* [Draft instruments waiting to be signed into law](https://shorter.matdata.eu/c2)
 
-* [All draft instruments signed into law](https://api.parliament.uk/s/c664a9f1)
+* [All draft instruments signed into law](https://shorter.matdata.eu/c3)
 
-* [Draft affirmatives signed into law](https://api.parliament.uk/sparql#query=%23+This+query+uses+classes+from+UK+Parliament's+procedure+ontology%3A+https%3A%2F%2Fukparliament.github.io%2Fontologies%2Fprocedure%2Fprocedure-ontology.html.%0A%0A%23+Once+draft+instruments+reach+the+end+of+parliamentary+procedure+there+is+the+potential+for+them+to+be+made+(signed+into+law).+For+the+draft+affirmative+procedure+this+can+happen+at+any+stage+after+the+final+House+has+approved+the+instrument.+This+query+looks+for+all+draft+affirmative+instrument+that+have+been+made+since+the+beginning+of+the+2017-19+session.+%0A%0APREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX+%3A+%3Chttps%3A%2F%2Fid.parliament.uk%2Fschema%2F%3E%0APREFIX+id%3A+%3Chttps%3A%2F%2Fid.parliament.uk%2F%3E%0A%23+The+above+rows+describe+where+the+datasets+that+this+query+is+built+on+come+from.+%0A%0Aselect+distinct+%3Fprocedure++%3Fsi+%3FsiName+%3FworkPackage+%3FLaidDate+%3FLayingBody+%3FCanBeMade+%3Fdate2+%3FdraftLink+%3FInstrumentMade+%3Fdate+%3FmadeLink+where%7B%0A%23+The+select+row+is+identifying+what+information+to+return+from+the+query.+These+are+all+variables+from+the+query+below.%0A%0A%23+SPARQL+variables+start+with+a+%3F+and+can+match+any+node+(resource+or+literal)+in+the+RDF+dataset.++%0A%0A++%3Fsi+a+%3AStatutoryInstrumentPaper%3B%0A++++++%3AstatutoryInstrumentPaperName+%3FsiName.%0A%23+An+SI+is+considered+a+workpackageable+thing+which+is+the+focus+of+a+workpackage.%0A++%0A++%3Fsi+%3AworkPackagedThingHasWorkPackage+%3FworkPackage.%0A%23+A+workpackage+is+a+group+of+business+items+under+a+procedure+or+as+determined+by+a+committee%2C+for+example%3A+business+items+considered+during+the+passage+of+a+particular+Statutory+Instrument.%0A++%0A++%3FworkPackage+%3AworkPackageHasProcedure%2Frdfs%3Alabel+%3Fprocedure.%0A++%3FworkPackage+%3AworkPackageHasProcedure+%3FprocedureID.%0A+++FILTER(%3FprocedureID+IN+(id%3AH5YJQsK2))%0A%23+This+query+is+only+looking+for+draft+affirmative+so+we+have+filtered+the+procedure+to+only+pick+up+the+draft+affirmative+ID.%0A++%0A++%3Fsi+%3AlaidThingHasLaying+%3Flaying.%0A++%3Flaying+%3AlayingHasLayingBody%2Frdfs%3Alabel+%3FLayingBody.%0A++%3Flaying+%3AlayingDate+%3FLaidDate.%0A++%0A+%3FworkPackage+++%3AworkPackageHasBusinessItem+%3Fbi.%0A++%3Fbi+%3AbusinessItemHasProcedureStep+%3FstepId%3B%0A++++++%3AbusinessItemDate+%3Fdate.%0A++++%3FstepId+%3AprocedureStepName+%3FInstrumentMade.%0A++OPTIONAL+%7B+%3Fbi+%3AbusinessItemHasBusinessItemWebLink+%3FmadeLink+%7D%0A++++FILTER+(%3FstepId+in+(id%3AJqzvdWEL))%0A%23+A+business+item+is+an+item+of+business+conducted+either+within+or+outside+Parliament.+Here+the+query+is+looking+for+the+'Instrument+made+(signed+into+law)'+step+in+order+to+pick+up+the+draft+instruments+that+have+been+made+once+they+have+concluded+their+procedure+in+Parliament.+%0A++%0A+++++++%3FworkPackage+++%3AworkPackageHasBusinessItem+%3Fbi2.%0A++%3Fbi2+%3AbusinessItemHasProcedureStep+%3FstepId2%3B%0A++++++%3AbusinessItemDate+%3Fdate2.%0A++++%3FstepId2+%3AprocedureStepName+%3FCanBeMade.%0A++OPTIONAL+%7B%3Fbi2+%3AbusinessItemHasBusinessItemWebLink+%3FdraftLink.%7D%0A++FILTER+(%3FstepId2+in+(id%3AWYDc91tD))%0A++%23+Here+the+query+is+looking+for+the+'Instrument+can+be+made+(signed+into+law)'+step+in+order+to+show+when+the+instrument+completed+its+procedure+in+Parliament.+You+can+then+see+a+comparison+of+how+long+it+took+between+leaving+Parliament+before+it+was+made+by+Government.++%0A%7D%0A&contentTypeConstruct=text%2Fturtle&contentTypeSelect=application%2Fsparql-results%2Bjson&endpoint=https%3A%2F%2Fapi.parliament.uk%2Fsparql&requestMethod=POST&tabTitle=Draft+affirmative+instruments+made+(signed+into+law).&headers=%7B%7D&outputFormat=table)
+* [Draft affirmatives signed into law](https://shorter.matdata.eu/c4)
 
-* [Draft affirmative remedial orders signed into law](https://api.parliament.uk/s/daf97581)
+* [Draft affirmative remedial orders signed into law](https://shorter.matdata.eu/c5)
 
-* [Draft negatives signed into law](https://api.parliament.uk/sparql#query=%23+This+query+uses+classes+from+UK+Parliament's+procedure+ontology%3A+https%3A%2F%2Fukparliament.github.io%2Fontologies%2Fprocedure%2Fprocedure-ontology.html.%0A%0A%23+Once+draft+instruments+reach+the+end+of+parliamentary+procedure+there+is+the+potential+for+them+to+be+made+(signed+into+law).+For+draft+negatives+this+can+happen+at+any+stage+after+the+prayer+period+has+ended+(as+long+as+the+House+has+not+rejected+the+instrument).+This+query+looks+for+all+draft+negative+instrument+that+have+been+made+since+the+beginning+of+the+2017-19+session.+%0A%0APREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX+%3A+%3Chttps%3A%2F%2Fid.parliament.uk%2Fschema%2F%3E%0APREFIX+id%3A+%3Chttps%3A%2F%2Fid.parliament.uk%2F%3E%0A%23+The+above+rows+describe+where+the+datasets+that+this+query+is+built+on+come+from.+%0A%0Aselect+distinct+%3Fprocedure++%3Fsi+%3FsiName+%3FworkPackage+%3FLaidDate+%3FLayingBody+%3FCanBeMade+%3Fdate2+%3FdraftLink+%3FInstrumentMade+%3Fdate+%3FmadeLink+where%7B%0A%23+The+select+row+is+identifying+what+information+to+return+from+the+query.+These+are+all+variables+from+the+query+below.%0A%0A%23+SPARQL+variables+start+with+a+%3F+and+can+match+any+node+(resource+or+literal)+in+the+RDF+dataset.++%0A%0A++%3Fsi+a+%3AStatutoryInstrumentPaper%3B%0A++++++%3AstatutoryInstrumentPaperName+%3FsiName.%0A%23+An+SI+is+considered+a+workpackageable+thing+which+is+the+focus+of+a+workpackage.%0A++%0A++%3Fsi+%3AworkPackagedThingHasWorkPackage+%3FworkPackage.%0A%23+A+workpackage+is+a+group+of+business+items+under+a+procedure+or+as+determined+by+a+committee%2C+for+example%3A+business+items+considered+during+the+passage+of+a+particular+Statutory+Instrument.%0A++%0A++%3FworkPackage+%3AworkPackageHasProcedure%2Frdfs%3Alabel+%3Fprocedure.%0A++%3FworkPackage+%3AworkPackageHasProcedure+%3FprocedureID.%0A+++FILTER(%3FprocedureID+IN+(id%3AgTgidljI))%0A%23+This+query+is+only+looking+for+draft+negatives+so+we+have+filtered+the+procedure+to+only+pick+up+the+draft+negative+ID%0A++%0A++%3Fsi+%3AlaidThingHasLaying+%3Flaying.%0A++%3Flaying+%3AlayingHasLayingBody%2Frdfs%3Alabel+%3FLayingBody.%0A++%3Flaying+%3AlayingDate+%3FLaidDate.%0A++%0A+%3FworkPackage+++%3AworkPackageHasBusinessItem+%3Fbi.%0A++%3Fbi+%3AbusinessItemHasProcedureStep+%3FstepId%3B%0A++++++%3AbusinessItemDate+%3Fdate.%0A++++%3FstepId+%3AprocedureStepName+%3FInstrumentMade.%0A++OPTIONAL+%7B+%3Fbi+%3AbusinessItemHasBusinessItemWebLink+%3FmadeLink+%7D%0A++++FILTER+(%3FstepId+in+(id%3AJqzvdWEL))%0A%23+A+business+item+is+an+item+of+business+conducted+either+within+or+outside+Parliament.+Here+the+query+is+looking+for+the+'Instrument+made+(signed+into+law)'+step+in+order+to+pick+up+the+draft+instruments+that+have+been+made+once+they+have+concluded+their+procedure+in+Parliament.+%0A++%0A+++++++%3FworkPackage+++%3AworkPackageHasBusinessItem+%3Fbi2.%0A++%3Fbi2+%3AbusinessItemHasProcedureStep+%3FstepId2%3B%0A++++++%3AbusinessItemDate+%3Fdate2.%0A++++%3FstepId2+%3AprocedureStepName+%3FCanBeMade.%0A++OPTIONAL+%7B%3Fbi2+%3AbusinessItemHasBusinessItemWebLink+%3FdraftLink.%7D%0A++FILTER+(%3FstepId2+in+(id%3AWYDc91tD))%0A++%23+Here+the+query+is+looking+for+the+'Instrument+can+be+made+(signed+into+law)'+step+in+order+to+show+when+the+instrument+completed+its+procedure+in+Parliament.+You+can+then+see+a+comparison+of+how+long+it+took+between+leaving+Parliament+before+it+was+made+by+Government.++%0A%7D%0A&contentTypeConstruct=text%2Fturtle&contentTypeSelect=application%2Fsparql-results%2Bjson&endpoint=https%3A%2F%2Fapi.parliament.uk%2Fsparql&requestMethod=POST&tabTitle=Draft+negative+instruments+made+(signed+into+law).&headers=%7B%7D&outputFormat=table)
+* [Draft negatives signed into law](https://shorter.matdata.eu/c6)
 
-* [Legislative reform orders signed into law](https://api.parliament.uk/s/18022f20)
+* [Legislative reform orders signed into law](https://shorter.matdata.eu/c7)
 
-* [Enhanced affirmative: Investigatory Powers Act 2016](https://api.parliament.uk/s/489276c4)
+* [Enhanced affirmative: Investigatory Powers Act 2016](https://shorter.matdata.eu/c8)
 
 
 ## Statutory Instruments and their preceding papers 
 
 Statutory instruments can be preceded by a number of different paper types (as detailed below). This query looks for all statutory instruments that were preceded in Parliament by another paper. 
 
-* [Statutory instruments with a preceding paper](https://api.parliament.uk/s/b204da96)
+* [Statutory instruments with a preceding paper](https://shorter.matdata.eu/c9)
 
 
 ### Statutory Instruments and their preceding proposed negative instruments
 
 Once a [proposed negative instrument](https://ukparliament.github.io/ontologies/procedure/meta/queries/instrument-types/proposed-negative-statutory-instruments/) has been considered by the European Statutory Instruments Committee and the Secondary Legislation Scrutiny Committee the Government can then lay a following Statutory Instrument. The following query shows all instruments that were preceded by a proposed negative statutory instrument:
 
-* [Statutory instruments with preceding proposed negative statutory instruments](https://api.parliament.uk/s/890265ef)
+* [Statutory instruments with preceding proposed negative statutory instruments](https://shorter.matdata.eu/ca)
 
 ### Statutory Instruments and their preceding published drafts 
 
 Once a [published draft under Paragraph 14 of Schedule 8 to the European Union (Withdrawal) Act 2018](https://ukparliament.github.io/ontologies/procedure/meta/queries/instrument-types/published-drafts-under-euwa/)) has completed its 28 day scrutiny period the Government can then lay a following Statutory Instrument under one of the affirmative procedures. The following query shows all instruments that were preceded by a published draft:
 
-* [Statutory instruments with preceding published drafts](https://api.parliament.uk/s/762d1529)
+* [Statutory instruments with preceding published drafts](https://shorter.matdata.eu/cb)
 
 ### Remedial Orders and their preceding proposed draft remedial orders
 
 Once a proposed draft remedial order has been before Parliament for 60 days then Government can then lay a following Statutory Instrument. The following query shows all instruments that were preceded by a proposed draft remedial order. Generally it will most likely be a draft affirmative remedial order that will have such a relationship but occasionally the Government may lay a made affirmative remedial order if the Joint Committee on Human Rights has recommended such action when considering the proposed draft remedial order. 
 
-* [Remedial Orders with preceding proposed draft remedial orders](https://api.parliament.uk/s/8ec8792e)
+* [Remedial Orders with preceding proposed draft remedial orders](https://shorter.matdata.eu/cc)
 
 ## Withdrawn, lapsed and revoked Statutory instruments
 
 This section focuses on statutory instruments whose parliamentary procedure  ended due to an action or inaction by the government:
 
-* [All withdrawn, lapsed and revoked statutory instruments](https://api.parliament.uk/s/9334e512)
+* [All withdrawn, lapsed and revoked statutory instruments](https://shorter.matdata.eu/cd)
 
 ### Revoked Statutory Instruments
 
 The following query looks for all made instruments that were revoked while they were still before Parliament. We do not actualise revoking steps for instruments that are revoked once their parliamentary procedure has concluded.
 
-* [Revoked instruments](https://api.parliament.uk/sparql#query=%23+This+query+uses+classes+from+UK+Parliament's+procedure+ontology%3A+https%3A%2F%2Fukparliament.github.io%2Fontologies%2Fprocedure%2Fprocedure-ontology.html.%0A%0A%23+The+following+query+looks+for+all+made+instruments+that+were+revoked+while+they+were+still+before+Parliament+(while+the+scrutiny+period+clock+is+still+in+play).+We+do+not+actualise+revoking+steps+for+instruments+that+are+revoked+once+their+parliamentary+procedure+has+concluded.%0A%0APREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX+%3A+%3Chttps%3A%2F%2Fid.parliament.uk%2Fschema%2F%3E%0APREFIX+id%3A+%3Chttps%3A%2F%2Fid.parliament.uk%2F%3E%0A%23+The+above+rows+describe+where+the+datasets+that+this+query+is+built+on+come+from.+%0A%0Aselect+distinct+%3Fsi+%3FsiName+%3FworkPackage+%3FLaidDate+%3FLayingBody+%3Fprocedure+%3FstepName+%3Fdate+%3FLink+%3FstepName2+%3Fdate2+%3FLink2+where%7B%0A%23+The+select+row+is+identifying+what+information+to+return+from+the+query.+These+are+all+variables+from+the+query+below.%0A%0A%23+SPARQL+variables+start+with+a+%3F+and+can+match+any+node+(resource+or+literal)+in+the+RDF+dataset.+++%0A++%0A++%3Fsi+a+%3AStatutoryInstrumentPaper%3B%0A++++++%3AstatutoryInstrumentPaperName+%3FsiName.+%0A%23+An+SI+is+considered+a+workpackageable+thing+which+is+the+focus+of+a+workpackage.%0A%0A++%3Fsi+%3AworkPackagedThingHasWorkPackage+%3FworkPackage.%0A%23+A+workpackage+is+a+group+of+business+items+under+a+procedure+or+as+determined+by+a+committee%2C+for+example%3A+business+items+considered+during+the+passage+of+a+particular+Statutory+Instrument.%0A%0A++%3FworkPackage+%3AworkPackageHasProcedure+%3FprocedureID.%0A++%3FworkPackage+%3AworkPackageHasProcedure%2Frdfs%3Alabel+%3Fprocedure.%0A++FILTER+(%3FprocedureID+IN+(id%3AiWugpxMn%2C+id%3A5S6p4YsP))%0A%23+As+made+instruments+are+the+only+instruments+that+can+be+revoked+we've+limited+the+query+to+the+made+affirmative+(iWugpxMn)+and+made+negative+(5S6p4YsP)+procedures.+If+you+are+only+interested+in+one+or+the+other+then+just+remove+the+relevant+ID.+%0A%0A++%3Fsi+%3AlaidThingHasLaying+%3Flaying.%0A++%3Flaying+%3AlayingDate+%3FLaidDate.%0A++%3Flaying+%3AlayingHasLayingBody%2Frdfs%3Alabel+%3FLayingBody.%0A%0A+%3FworkPackage+++%3AworkPackageHasBusinessItem+%3Fbi.%0A++%3Fbi+%3AbusinessItemHasProcedureStep+%3FstepId%3B%0A++++++%3AbusinessItemDate+%3Fdate.%0A++++%3FstepId+%3AprocedureStepName+%3FstepName.%0A++%3Fbi+%3AbusinessItemHasBusinessItemWebLink+%3FLink%0A++FILTER+(%3FstepId+in+(id%3A6PTsDeBN))%0A%23+A+business+item+is+an+item+of+business+conducted+either+within+or+outside+Parliament.+Here+the+query+is+looking+for+the+'Instrument+revoked+by+another+instrument'+step+in+order+to+pick+up+the+draft+instruments+that+have+been+made+once+they+have+concluded+their+procedure+in+Parliament.+%0A%0A+OPTIONAL+%7B++++++%3FworkPackage+++%3AworkPackageHasBusinessItem+%3Fbi2.%0A++%3Fbi2+%3AbusinessItemHasProcedureStep+%3FstepId2%3B%0A++++++%3AbusinessItemDate+%3Fdate2.%0A++++%3FstepId2+%3AprocedureStepName+%3FstepName2.%0A++%3Fbi2+%3AbusinessItemHasBusinessItemWebLink+%3FLink2%0A++++FILTER+(%3FstepId2+in+(id%3AHQxUYTjf))%7D%0A++%23+Here+the+query+is+looking+for+the+'Instrument+replaced+by+revoking+instrument'.+When+an+instrument+is+revoked+the+law+itself+won't+always+be+replaced%2C+but+in+some+cases+it+could+be+amended+or+incorporated+into+the+new+revoking+instrument.+%0A%0A++%0A%7D%0A&contentTypeConstruct=text%2Fturtle&contentTypeSelect=application%2Fsparql-results%2Bjson&endpoint=https%3A%2F%2Fapi.parliament.uk%2Fsparql&requestMethod=POST&tabTitle=Instruments+revoked+while+before+Parliament&headers=%7B%7D&outputFormat=table)
+* [Revoked instruments](https://shorter.matdata.eu/ce)
 
 ### Made affirmative Statutory Instruments lapsed
 
 The following query looks at made affirmative instruments (including remedial orders) that were not approved by both Houses by the time the approval period ended. If this happens the instrument lapses and cannot remain law. 
 
-* [Lapsed instruments](https://api.parliament.uk/s/84fc468f)
+* [Lapsed instruments](https://shorter.matdata.eu/cf)
 
 ### Void Statutory Instruments
 
 The following query looks for all made affirmative and made negative instruments that were made void by Government after being signed into law. An instrument can be made void when it has been made/published by mistake. This is an extremely rare occurence, the normal procedure for such instances would be for the instrument to be revoked. When an instrument is void the procedure concludes and the instrument is removed from legislation.gov.uk as if it was never signed into law. 
 
-* [Void instruments](https://api.parliament.uk/s/d850d6cf) 
+* [Void instruments](https://shorter.matdata.eu/cg) 
 
 ### Withdrawn Statutory Instruments
 
 The following query looks for all draft instruments withdrawn from the House of Commons and House of Lords.
 
-* [Withdrawn instruments](https://api.parliament.uk/s/5bc0146e)
+* [Withdrawn instruments](https://shorter.matdata.eu/ch)
 
